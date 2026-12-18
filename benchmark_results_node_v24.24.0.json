@@ -1,0 +1,128 @@
+{
+  "timestamp": "2026-12-18T07:59:15.243Z",
+  "node_version": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "results": {
+    "Forward Email Production": {
+      "configName": "Forward Email Production",
+      "setup_time": 55.303447,
+      "insert_ops_per_sec": 29466,
+      "select_ops_per_sec": 35795,
+      "update_ops_per_sec": 55744,
+      "delete_ops_per_sec": 121007,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "Memory Temp Storage": {
+      "configName": "Memory Temp Storage",
+      "setup_time": 46.591535,
+      "insert_ops_per_sec": 31767,
+      "select_ops_per_sec": 43106,
+      "update_ops_per_sec": 57770,
+      "delete_ops_per_sec": 168748,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "Synchronous OFF (Unsafe)": {
+      "configName": "Synchronous OFF (Unsafe)",
+      "setup_time": 44.477937,
+      "insert_ops_per_sec": 33413,
+      "select_ops_per_sec": 42866,
+      "update_ops_per_sec": 58205,
+      "delete_ops_per_sec": 176491,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "Synchronous EXTRA (Safe)": {
+      "configName": "Synchronous EXTRA (Safe)",
+      "setup_time": 46.638381,
+      "insert_ops_per_sec": 12215,
+      "select_ops_per_sec": 41994,
+      "update_ops_per_sec": 14585,
+      "delete_ops_per_sec": 166030,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "No Auto Vacuum": {
+      "configName": "No Auto Vacuum",
+      "setup_time": 47.742633,
+      "insert_ops_per_sec": 14758,
+      "select_ops_per_sec": 41551,
+      "update_ops_per_sec": 56014,
+      "delete_ops_per_sec": 151584,
+      "vacuum_time": 18.93894,
+      "db_size_mb": "4.12",
+      "wal_size_mb": "7.41",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "Incremental Vacuum": {
+      "configName": "Incremental Vacuum",
+      "setup_time": 46.21268,
+      "insert_ops_per_sec": 28205,
+      "select_ops_per_sec": 42772,
+      "update_ops_per_sec": 55310,
+      "delete_ops_per_sec": 160128,
+      "vacuum_time": 17.619471,
+      "db_size_mb": "4.13",
+      "wal_size_mb": "7.41",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "WAL Autocheckpoint 1000": {
+      "configName": "WAL Autocheckpoint 1000",
+      "setup_time": 47.470002,
+      "insert_ops_per_sec": 30880,
+      "select_ops_per_sec": 40613,
+      "update_ops_per_sec": 56078,
+      "delete_ops_per_sec": 176616,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "Cache Size 64MB": {
+      "configName": "Cache Size 64MB",
+      "setup_time": 47.396939,
+      "insert_ops_per_sec": 30787,
+      "select_ops_per_sec": 43321,
+      "update_ops_per_sec": 55458,
+      "delete_ops_per_sec": 174520,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "MMAP 256MB": {
+      "configName": "MMAP 256MB",
+      "setup_time": 46.538659,
+      "insert_ops_per_sec": 30041,
+      "select_ops_per_sec": 43025,
+      "update_ops_per_sec": 56518,
+      "delete_ops_per_sec": 169090,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3-multiple-ciphers"
+    },
+    "better-sqlite3 (no encryption)": {
+      "configName": "better-sqlite3 (no encryption)",
+      "setup_time": 15.784566,
+      "insert_ops_per_sec": 64081,
+      "select_ops_per_sec": 42663,
+      "update_ops_per_sec": 121369,
+      "delete_ops_per_sec": 164690,
+      "vacuum_time": 0,
+      "db_size_mb": "3.98",
+      "wal_size_mb": "4.04",
+      "library": "better-sqlite3"
+    }
+  }
+}

@@ -114,7 +114,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 
 ### Latest Automated Benchmark Results
 
-**Last Updated:** 2026-12-17
+**Last Updated:** 2026-12-18
 
 #### Cache Size 64MB
 
@@ -139,6 +139,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 104.5 | 6,752 | 47,317 | 19,839 | 87,897 | 3.98 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 99.1 | 20,130 | 31,114 | 39,138 | 108,378 | 3.98 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 76.4 | 18,596 | 34,958 | 32,458 | 96,656 | 3.98 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 75.0 | 17,658 | 23,800 | 31,514 | 76,249 | 3.98 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 106.8 | 9,385 | 10,502 | 15,585 | 79,170 | 3.98 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 97.7 | 9,905 | 32,380 | 18,792 | 75,216 | 3.98 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 101.0 | 8,726 | 33,371 | 15,310 | 67,056 | 3.98 |
@@ -157,6 +158,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 95.7 | 16,270 | 53,483 | 27,918 | 107,712 | 3.98 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 71.6 | 17,539 | 23,964 | 28,289 | 72,854 | 3.98 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 77.2 | 22,823 | 49,303 | 40,755 | 122,820 | 3.98 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 47.4 | 30,787 | 43,321 | 55,458 | 174,520 | 3.98 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 97.8 | 9,848 | 15,344 | 18,032 | 87,176 | 3.98 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 97.0 | 10,043 | 32,479 | 18,239 | 92,764 | 3.98 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 96.1 | 9,684 | 33,121 | 18,216 | 85,970 | 3.98 |
@@ -192,6 +194,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 72.6 | 15,675 | 27,877 | 26,570 | 82,864 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 70.6 | 18,073 | 23,705 | 31,692 | 76,781 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 106.7 | 15,947 | 29,456 | 26,506 | 80,978 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 72.0 | 17,374 | 25,226 | 31,478 | 80,887 | 3.98 |
 
 #### Forward Email Production
 
@@ -216,6 +219,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 162.8 | 11,272 | 45,445 | 20,393 | 63,967 | 3.98 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 137.1 | 18,726 | 28,089 | 38,551 | 80,959 | 3.98 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 130.3 | 12,458 | 28,132 | 31,581 | 66,520 | 3.98 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 111.1 | 15,894 | 22,203 | 30,595 | 54,333 | 3.98 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 123.6 | 9,938 | 7,497 | 10,446 | 66,203 | 3.98 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 121.6 | 9,404 | 31,049 | 12,056 | 34,265 | 3.98 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 116.2 | 8,330 | 31,653 | 15,229 | 53,740 | 3.98 |
@@ -234,6 +238,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 108.6 | 15,961 | 60,548 | 29,071 | 100,150 | 3.98 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 96.9 | 16,137 | 21,941 | 30,795 | 55,024 | 3.98 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 115.6 | 20,991 | 46,072 | 34,698 | 60,187 | 3.98 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 55.3 | 29,466 | 35,795 | 55,744 | 121,007 | 3.98 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 113.1 | 9,032 | 15,189 | 17,763 | 53,723 | 3.98 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 113.6 | 9,572 | 31,101 | 18,170 | 61,312 | 3.98 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 124.4 | 9,200 | 30,847 | 18,005 | 60,938 | 3.98 |
@@ -269,6 +274,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 97.9 | 14,397 | 25,429 | 26,015 | 63,440 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 95.9 | 16,473 | 21,882 | 31,032 | 61,877 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 133.8 | 14,704 | 26,983 | 27,082 | 68,629 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 84.1 | 15,206 | 22,583 | 30,955 | 60,056 | 3.98 |
 
 #### Incremental Vacuum
 
@@ -293,6 +299,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 115.8 | 11,285 | 47,650 | 19,961 | 83,977 | 4.13 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 108.9 | 20,685 | 29,877 | 39,693 | 112,994 | 4.13 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 118.0 | 18,624 | 32,660 | 32,430 | 94,733 | 4.13 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 77.4 | 16,523 | 22,318 | 28,715 | 73,067 | 4.13 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 96.9 | 10,628 | 16,821 | 19,934 | 117,509 | 4.13 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 100.1 | 9,943 | 33,441 | 18,635 | 82,974 | 4.13 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 101.0 | 8,781 | 31,898 | 15,264 | 67,783 | 4.13 |
@@ -311,6 +318,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 88.7 | 16,135 | 61,612 | 26,038 | 78,740 | 4.13 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 70.3 | 17,133 | 22,747 | 30,610 | 78,223 | 4.13 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 58.8 | 23,224 | 42,545 | 33,732 | 67,696 | 4.13 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 46.2 | 28,205 | 42,772 | 55,310 | 160,128 | 4.13 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 100.6 | 9,695 | 13,826 | 17,858 | 86,573 | 4.13 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 96.3 | 9,982 | 30,632 | 18,263 | 91,066 | 4.13 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 98.4 | 9,766 | 32,600 | 17,687 | 85,455 | 4.13 |
@@ -346,6 +354,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 74.4 | 15,265 | 27,417 | 26,459 | 71,068 | 4.13 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 72.6 | 17,355 | 21,502 | 30,987 | 75,506 | 4.13 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 104.0 | 16,365 | 29,258 | 26,915 | 81,050 | 4.13 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 74.4 | 16,877 | 22,912 | 30,551 | 74,934 | 4.13 |
 
 #### MMAP 256MB
 
@@ -370,6 +379,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 127.2 | 11,397 | 47,495 | 19,766 | 91,266 | 3.98 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 104.8 | 20,306 | 30,508 | 38,696 | 111,982 | 3.98 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 76.8 | 18,274 | 34,875 | 32,108 | 93,932 | 3.98 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 73.0 | 17,032 | 23,670 | 30,408 | 73,014 | 3.98 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 107.2 | 9,419 | 13,363 | 19,434 | 94,153 | 3.98 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 98.5 | 10,218 | 34,443 | 18,783 | 88,960 | 3.98 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 101.6 | 8,810 | 33,779 | 15,360 | 69,920 | 3.98 |
@@ -388,6 +398,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 90.2 | 16,669 | 56,799 | 29,189 | 120,438 | 3.98 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 71.7 | 16,967 | 22,408 | 31,212 | 77,736 | 3.98 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 56.9 | 24,242 | 51,334 | 41,417 | 126,711 | 3.98 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 46.5 | 30,041 | 43,025 | 56,518 | 169,090 | 3.98 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 98.6 | 9,620 | 15,633 | 18,122 | 82,420 | 3.98 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 96.9 | 9,914 | 32,293 | 18,157 | 90,245 | 3.98 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 98.0 | 9,908 | 33,508 | 18,164 | 81,281 | 3.98 |
@@ -423,6 +434,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 72.8 | 13,471 | 25,349 | 25,976 | 54,864 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 70.5 | 18,004 | 23,452 | 31,063 | 49,097 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 119.3 | 16,484 | 27,690 | 27,142 | 55,847 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 76.9 | 17,084 | 25,222 | 31,318 | 73,228 | 3.98 |
 
 #### Memory Temp Storage
 
@@ -447,6 +459,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 133.1 | 11,205 | 33,391 | 14,780 | 66,168 | 3.98 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 111.9 | 20,153 | 29,952 | 38,084 | 108,331 | 3.98 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 95.4 | 3,946 | 34,214 | 32,247 | 81,646 | 3.98 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 72.6 | 16,907 | 23,396 | 29,904 | 75,443 | 3.98 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 118.3 | 8,792 | 12,608 | 16,794 | 81,281 | 3.98 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 100.0 | 10,226 | 33,217 | 18,611 | 82,223 | 3.98 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 102.0 | 8,806 | 32,870 | 15,262 | 67,372 | 3.98 |
@@ -465,6 +478,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 111.1 | 16,419 | 63,319 | 29,172 | 117,606 | 3.98 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 70.7 | 17,148 | 23,763 | 31,004 | 77,979 | 3.98 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 86.2 | 23,248 | 50,071 | 40,837 | 129,500 | 3.98 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 46.6 | 31,767 | 43,106 | 57,770 | 168,748 | 3.98 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 99.7 | 8,322 | 15,507 | 18,095 | 81,880 | 3.98 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 96.3 | 6,658 | 25,696 | 17,844 | 84,803 | 3.98 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 97.2 | 9,979 | 32,078 | 18,130 | 89,518 | 3.98 |
@@ -500,6 +514,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 73.3 | 15,112 | 25,963 | 26,224 | 58,875 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 70.8 | 18,032 | 22,994 | 31,544 | 69,994 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 110.6 | 15,431 | 29,432 | 26,869 | 61,448 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 75.8 | 17,147 | 24,335 | 30,761 | 53,952 | 3.98 |
 
 #### No Auto Vacuum
 
@@ -524,6 +539,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 120.8 | 11,345 | 47,496 | 20,062 | 91,441 | 4.12 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 98.7 | 20,845 | 24,780 | 39,053 | 112,486 | 4.12 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 84.0 | 18,653 | 31,701 | 32,457 | 91,525 | 4.12 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 71.9 | 17,204 | 21,817 | 30,239 | 75,216 | 4.12 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 100.2 | 9,981 | 16,660 | 19,736 | 113,340 | 4.12 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 99.0 | 9,905 | 29,382 | 18,713 | 83,591 | 4.12 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 102.4 | 8,806 | 27,379 | 15,049 | 70,517 | 4.12 |
@@ -542,6 +558,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 82.0 | 16,694 | 66,048 | 29,425 | 108,178 | 4.12 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 73.6 | 16,338 | 23,849 | 29,228 | 76,429 | 4.12 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 78.5 | 18,128 | 49,963 | 41,848 | 126,550 | 4.12 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 47.7 | 14,758 | 41,551 | 56,014 | 151,584 | 4.12 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 99.3 | 9,757 | 14,620 | 17,738 | 78,162 | 4.12 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 98.1 | 9,917 | 27,705 | 17,918 | 89,437 | 4.12 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 97.9 | 9,973 | 28,272 | 18,076 | 85,749 | 4.12 |
@@ -577,6 +594,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 71.6 | 14,919 | 27,709 | 26,327 | 75,994 | 4.12 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 72.7 | 16,945 | 21,831 | 31,271 | 73,774 | 4.12 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 98.1 | 16,343 | 32,378 | 28,893 | 86,528 | 4.12 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 73.1 | 16,560 | 23,333 | 30,635 | 73,823 | 4.12 |
 
 #### Synchronous EXTRA (Safe)
 
@@ -601,6 +619,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 168.6 | 4,110 | 42,284 | 1,249 | 74,571 | 3.98 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 114.6 | 3,697 | 27,844 | 4,323 | 84,041 | 3.98 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 91.6 | 3,998 | 33,198 | 6,461 | 68,578 | 3.98 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 74.9 | 4,620 | 22,380 | 5,924 | 66,765 | 3.98 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 144.2 | 2,973 | 9,294 | 4,405 | 96,852 | 3.98 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 103.1 | 1,161 | 28,242 | 3,525 | 71,808 | 3.98 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 104.2 | 4,259 | 31,782 | 4,923 | 33,272 | 3.98 |
@@ -619,6 +638,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 95.0 | 3,909 | 61,700 | 6,400 | 87,589 | 3.98 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 76.6 | 4,538 | 23,158 | 5,463 | 68,743 | 3.98 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 65.8 | 3,176 | 42,785 | 7,559 | 124,797 | 3.98 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 46.6 | 12,215 | 41,994 | 14,585 | 166,030 | 3.98 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 101.7 | 2,725 | 15,114 | 3,346 | 74,766 | 3.98 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 100.4 | 3,018 | 30,549 | 3,917 | 72,754 | 3.98 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 101.2 | 3,023 | 31,018 | 4,334 | 70,942 | 3.98 |
@@ -654,6 +674,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 74.8 | 5,626 | 27,050 | 7,409 | 67,150 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 73.2 | 3,718 | 22,500 | 5,873 | 65,151 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 111.0 | 2,523 | 29,983 | 6,613 | 76,051 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 73.9 | 4,286 | 23,033 | 5,914 | 69,945 | 3.98 |
 
 #### Synchronous OFF (Unsafe)
 
@@ -678,6 +699,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 91.1 | 12,089 | 44,267 | 20,247 | 79,815 | 3.98 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 61.9 | 23,133 | 30,422 | 38,203 | 107,250 | 3.98 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 56.9 | 20,375 | 34,108 | 33,293 | 90,860 | 3.98 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 69.3 | 19,194 | 23,424 | 30,414 | 73,719 | 3.98 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 126.4 | 8,617 | 9,316 | 15,436 | 78,382 | 3.98 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 97.9 | 10,818 | 33,729 | 19,006 | 77,736 | 3.98 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 104.5 | 8,005 | 33,194 | 15,429 | 68,157 | 3.98 |
@@ -696,6 +718,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 53.6 | 17,973 | 66,114 | 30,231 | 117,883 | 3.98 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 69.2 | 18,999 | 22,747 | 32,671 | 81,281 | 3.98 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 41.7 | 26,249 | 48,852 | 42,941 | 131,372 | 3.98 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 44.5 | 33,413 | 42,866 | 58,205 | 176,491 | 3.98 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 98.3 | 10,441 | 15,529 | 18,209 | 42,366 | 3.98 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 102.2 | 8,826 | 30,904 | 18,510 | 89,847 | 3.98 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 97.8 | 10,487 | 32,856 | 18,527 | 88,020 | 3.98 |
@@ -731,6 +754,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 68.3 | 16,553 | 27,447 | 25,764 | 75,131 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 69.4 | 19,294 | 23,355 | 32,214 | 78,468 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 67.7 | 16,811 | 28,032 | 28,250 | 86,453 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 71.6 | 18,429 | 24,144 | 32,408 | 77,979 | 3.98 |
 
 #### WAL Autocheckpoint 1000
 
@@ -755,6 +779,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3-multiple-ciphers | 113.5 | 11,394 | 47,813 | 19,865 | 80,522 | 3.98 |
 | v22.23.4 | better-sqlite3-multiple-ciphers | 101.1 | 20,407 | 30,984 | 39,457 | 118,963 | 3.98 |
 | v22.23.5 | better-sqlite3-multiple-ciphers | 87.5 | 18,918 | 30,599 | 32,432 | 93,231 | 3.98 |
+| v22.24.0 | better-sqlite3-multiple-ciphers | 71.6 | 17,388 | 22,670 | 30,220 | 74,543 | 3.98 |
 | v24.11.1 | better-sqlite3-multiple-ciphers | 118.2 | 10,511 | 14,410 | 19,432 | 107,550 | 3.98 |
 | v24.12.0 | better-sqlite3-multiple-ciphers | 98.2 | 9,943 | 33,606 | 18,729 | 85,455 | 3.98 |
 | v24.13.0 | better-sqlite3-multiple-ciphers | 101.2 | 8,738 | 33,746 | 15,262 | 70,512 | 3.98 |
@@ -773,6 +798,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3-multiple-ciphers | 97.5 | 15,630 | 51,696 | 28,657 | 120,438 | 3.98 |
 | v24.22.3 | better-sqlite3-multiple-ciphers | 70.1 | 17,730 | 23,817 | 31,850 | 79,283 | 3.98 |
 | v24.23.0 | better-sqlite3-multiple-ciphers | 69.7 | 22,384 | 49,377 | 40,548 | 123,870 | 3.98 |
+| v24.24.0 | better-sqlite3-multiple-ciphers | 47.5 | 30,880 | 40,613 | 56,078 | 176,616 | 3.98 |
 | v25.2.0 | better-sqlite3-multiple-ciphers | 99.7 | 9,608 | 14,918 | 18,115 | 83,598 | 3.98 |
 | v25.2.1 | better-sqlite3-multiple-ciphers | 96.4 | 9,943 | 32,686 | 18,128 | 91,912 | 3.98 |
 | v25.3.0 | better-sqlite3-multiple-ciphers | 97.2 | 9,973 | 33,224 | 18,194 | 83,949 | 3.98 |
@@ -808,6 +834,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3-multiple-ciphers | 73.0 | 14,799 | 27,645 | 26,515 | 79,758 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 71.1 | 17,746 | 23,390 | 30,821 | 76,840 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 102.0 | 16,091 | 30,276 | 27,512 | 74,239 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 72.3 | 17,151 | 25,052 | 30,544 | 51,824 | 3.98 |
 
 #### better-sqlite3 (no encryption)
 
@@ -832,6 +859,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | better-sqlite3 | 72.9 | 30,208 | 45,278 | 49,738 | 92,106 | 3.98 |
 | v22.23.4 | better-sqlite3 | 62.7 | 37,365 | 30,557 | 69,522 | 111,123 | 3.98 |
 | v22.23.5 | better-sqlite3 | 67.1 | 31,711 | 35,134 | 51,731 | 100,553 | 3.98 |
+| v22.24.0 | better-sqlite3 | 30.0 | 26,593 | 23,114 | 48,622 | 70,686 | 3.98 |
 | v24.11.1 | - | - | - | - | - | - | - |
 | v24.12.0 | better-sqlite3 | 28.4 | 28,691 | 33,270 | 51,436 | 81,753 | 3.98 |
 | v24.13.0 | better-sqlite3 | 29.0 | 23,477 | 33,379 | 37,256 | 72,934 | 3.98 |
@@ -850,6 +878,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | better-sqlite3 | 61.3 | 36,210 | 63,038 | 65,003 | 127,681 | 3.98 |
 | v24.22.3 | better-sqlite3 | 30.1 | 26,768 | 21,534 | 49,978 | 76,605 | 3.98 |
 | v24.23.0 | better-sqlite3 | 36.9 | 41,879 | 47,998 | 67,453 | 128,999 | 3.98 |
+| v24.24.0 | better-sqlite3 | 15.8 | 64,081 | 42,663 | 121,369 | 164,690 | 3.98 |
 | v25.2.0 | - | - | - | - | - | - | - |
 | v25.2.1 | better-sqlite3 | 26.9 | 29,015 | 33,338 | 51,162 | 93,110 | 3.98 |
 | v25.3.0 | better-sqlite3 | 28.4 | 29,734 | 32,338 | 51,872 | 88,331 | 3.98 |
@@ -885,6 +914,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | better-sqlite3 | 30.4 | 24,580 | 28,017 | 43,540 | 80,528 | 3.98 |
 | v27.0.0-alpha.0.2.0 | better-sqlite3 | 27.2 | 30,208 | 22,781 | 51,616 | 77,495 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3 | 62.9 | 26,500 | 28,890 | 45,410 | 71,429 | 3.98 |
+| v27.0.0-alpha.0.4.0 | better-sqlite3 | 27.2 | 29,149 | 24,060 | 50,477 | 81,546 | 3.98 |
 
 ### Performance Comparison Summary
 
@@ -909,6 +939,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v22.23.3 | linux | x64 | 10/27/2026, 7:38:19 AM |
 | v22.23.4 | linux | x64 | 11/20/2026, 9:54:18 AM |
 | v22.23.5 | linux | x64 | 12/17/2026, 8:17:30 AM |
+| v22.24.0 | linux | x64 | 12/18/2026, 7:58:50 AM |
 | v24.11.1 | linux | x64 | 11/14/2025, 1:33:38 PM |
 | v24.12.0 | linux | x64 | 12/18/2025, 2:42:14 AM |
 | v24.13.0 | linux | x64 | 2/19/2026, 3:09:49 AM |
@@ -927,6 +958,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v24.22.2 | linux | x64 | 11/5/2026, 9:18:34 AM |
 | v24.22.3 | linux | x64 | 11/21/2026, 9:31:32 AM |
 | v24.23.0 | linux | x64 | 12/10/2026, 4:41:58 PM |
+| v24.24.0 | linux | x64 | 12/18/2026, 7:59:15 AM |
 | v25.2.0 | linux | x64 | 11/14/2025, 5:56:49 PM |
 | v25.2.1 | linux | x64 | 11/18/2025, 2:41:30 AM |
 | v25.3.0 | linux | x64 | 1/14/2026, 2:53:55 AM |
@@ -962,16 +994,17 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.1.1 | linux | x64 | 11/23/2026, 10:35:29 AM |
 | v27.0.0-alpha.0.2.0 | linux | x64 | 11/26/2026, 10:42:15 AM |
 | v27.0.0-alpha.0.3.0 | linux | x64 | 12/10/2026, 4:42:04 PM |
+| v27.0.0-alpha.0.4.0 | linux | x64 | 12/18/2026, 7:58:46 AM |
 
 ### Best Performers by Operation Type
 
-**Insert Operations:** better-sqlite3 (no encryption) on Node.js v22.13.0 (44,889 ops/sec)
+**Insert Operations:** better-sqlite3 (no encryption) on Node.js v24.24.0 (64,081 ops/sec)
 
 **Select Operations:** Synchronous OFF (Unsafe) on Node.js v26.12.1 (67,637 ops/sec)
 
-**Update Operations:** better-sqlite3 (no encryption) on Node.js v22.13.0 (87,725 ops/sec)
+**Update Operations:** better-sqlite3 (no encryption) on Node.js v24.24.0 (121,369 ops/sec)
 
-**Delete Operations:** better-sqlite3 (no encryption) on Node.js v24.20.0 (167,112 ops/sec)
+**Delete Operations:** WAL Autocheckpoint 1000 on Node.js v24.24.0 (176,616 ops/sec)
 
 
 
