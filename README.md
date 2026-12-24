@@ -114,7 +114,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 
 ### Latest Automated Benchmark Results
 
-**Last Updated:** 2026-12-23
+**Last Updated:** 2026-12-24
 
 #### Cache Size 64MB
 
@@ -195,6 +195,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 70.6 | 18,073 | 23,705 | 31,692 | 76,781 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 106.7 | 15,947 | 29,456 | 26,506 | 80,978 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 77.3 | 22,062 | 51,183 | 38,623 | 113,585 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 87.3 | 22,756 | 33,464 | 42,111 | 124,239 | 3.98 |
 
 #### Forward Email Production
 
@@ -275,6 +276,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 95.9 | 16,473 | 21,882 | 31,032 | 61,877 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 133.8 | 14,704 | 26,983 | 27,082 | 68,629 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 113.6 | 21,249 | 48,101 | 39,210 | 119,417 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 119.5 | 16,608 | 30,498 | 42,438 | 110,742 | 3.98 |
 
 #### Incremental Vacuum
 
@@ -355,6 +357,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 72.6 | 17,355 | 21,502 | 30,987 | 75,506 | 4.13 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 104.0 | 16,365 | 29,258 | 26,915 | 81,050 | 4.13 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 67.2 | 21,959 | 51,138 | 39,113 | 124,969 | 4.13 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 82.1 | 22,350 | 33,827 | 42,771 | 123,548 | 4.13 |
 
 #### MMAP 256MB
 
@@ -435,6 +438,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 70.5 | 18,004 | 23,452 | 31,063 | 49,097 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 119.3 | 16,484 | 27,690 | 27,142 | 55,847 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 78.6 | 21,539 | 50,967 | 38,559 | 110,705 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 83.0 | 21,667 | 34,085 | 45,828 | 128,320 | 3.98 |
 
 #### Memory Temp Storage
 
@@ -515,6 +519,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 70.8 | 18,032 | 22,994 | 31,544 | 69,994 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 110.6 | 15,431 | 29,432 | 26,869 | 61,448 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 76.4 | 22,036 | 50,585 | 39,410 | 126,711 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 93.0 | 22,151 | 33,024 | 46,518 | 126,151 | 3.98 |
 
 #### No Auto Vacuum
 
@@ -595,6 +600,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 72.7 | 16,945 | 21,831 | 31,271 | 73,774 | 4.12 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 98.1 | 16,343 | 32,378 | 28,893 | 86,528 | 4.12 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 73.3 | 22,132 | 46,716 | 39,316 | 127,845 | 4.12 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 85.1 | 21,320 | 33,695 | 42,471 | 129,904 | 4.12 |
 
 #### Synchronous EXTRA (Safe)
 
@@ -675,6 +681,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 73.2 | 3,718 | 22,500 | 5,873 | 65,151 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 111.0 | 2,523 | 29,983 | 6,613 | 76,051 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 61.6 | 4,343 | 48,143 | 3,579 | 115,433 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 95.6 | 4,501 | 34,192 | 2,818 | 113,947 | 3.98 |
 
 #### Synchronous OFF (Unsafe)
 
@@ -755,6 +762,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 69.4 | 19,294 | 23,355 | 32,214 | 78,468 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 67.7 | 16,811 | 28,032 | 28,250 | 86,453 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 48.7 | 24,453 | 51,006 | 39,557 | 119,875 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 55.3 | 25,697 | 33,441 | 45,335 | 134,300 | 3.98 |
 
 #### WAL Autocheckpoint 1000
 
@@ -835,6 +843,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3-multiple-ciphers | 71.1 | 17,746 | 23,390 | 30,821 | 76,840 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3-multiple-ciphers | 102.0 | 16,091 | 30,276 | 27,512 | 74,239 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3-multiple-ciphers | 98.6 | 21,430 | 44,857 | 39,184 | 123,274 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3-multiple-ciphers | 98.7 | 22,502 | 31,896 | 43,730 | 135,501 | 3.98 |
 
 #### better-sqlite3 (no encryption)
 
@@ -915,6 +924,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | better-sqlite3 | 27.2 | 30,208 | 22,781 | 51,616 | 77,495 | 3.98 |
 | v27.0.0-alpha.0.3.0 | better-sqlite3 | 62.9 | 26,500 | 28,890 | 45,410 | 71,429 | 3.98 |
 | v27.0.0-alpha.0.4.0 | better-sqlite3 | 49.1 | 39,247 | 46,876 | 66,661 | 131,044 | 3.98 |
+| v27.0.0-alpha.0.5.0 | better-sqlite3 | 63.5 | 43,252 | 31,847 | 80,585 | 127,584 | 3.98 |
 
 ### Performance Comparison Summary
 
@@ -995,6 +1005,7 @@ While encryption adds overhead, it provides quantum-resistant security for sensi
 | v27.0.0-alpha.0.2.0 | linux | x64 | 11/26/2026, 10:42:15 AM |
 | v27.0.0-alpha.0.3.0 | linux | x64 | 12/10/2026, 4:42:04 PM |
 | v27.0.0-alpha.0.4.0 | linux | x64 | 12/23/2026, 8:37:24 AM |
+| v27.0.0-alpha.0.5.0 | linux | x64 | 12/24/2026, 8:38:13 AM |
 
 ### Best Performers by Operation Type
 
